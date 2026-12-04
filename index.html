@@ -561,7 +561,7 @@ footer .marque{font-family:'Bebas Neue';font-size:1.1rem;letter-spacing:.15em;co
         <p style="margin:4px 0"><span data-i18n="acc.connected">Connected:</span> <b id="auth-qui"></b></p>
         <button type="button" class="btn fantome" onclick="seDeconnecter()" data-i18n="acc.logout">Log out</button>
       </div>
-      <div style="font-size:.66rem;opacity:.5;margin-top:8px">version : COMPTES-163</div>
+      <div style="font-size:.66rem;opacity:.5;margin-top:8px">version : COMPTES-164</div>
     </div>
     <div class="verre" id="dejaFiche" style="display:none;margin-bottom:16px">
       <h3 class="accent" data-i18n="acc.haveCard">Your card is created ✓</h3>
@@ -1570,7 +1570,7 @@ en:{
   "bt.seeRank":"See the ranking",
   "bt.saveWarn":"⚠️ Score not saved (login). Please try again later.",
   "bt.quitConfirm":"Leave the game? Your round will not be saved.",
-  "pt.blindtest":"Blind Test bonus","pt.awVotes":"World Awards votes","pt.awards":"World Awards prize","x.awBaseline":"Celebrating the fans. Celebrating the community.",
+  "pt.blindtest":"Blind Test bonus","pt.noel":"Christmas welcome bonus","pt.awVotes":"World Awards votes","pt.awards":"World Awards prize","x.awBaseline":"Celebrating the fans. Celebrating the community.",
   "bdg.blindtest1":"Blind Test — Gold",
   "bdg.blindtest2":"Blind Test — Silver",
   "bdg.blindtest3":"Blind Test — Bronze",
@@ -1910,7 +1910,7 @@ fr:{
   "bt.seeRank":"Voir le classement",
   "bt.saveWarn":"⚠️ Score non enregistré (connexion). Réessaie plus tard.",
   "bt.quitConfirm":"Quitter le jeu ? Ta partie ne sera pas enregistrée.",
-  "pt.blindtest":"Bonus Blind Test","pt.awVotes":"Votes aux World Awards","pt.awards":"Récompense World Awards","x.awBaseline":"On célèbre les fans. On célèbre la communauté.",
+  "pt.blindtest":"Bonus Blind Test","pt.noel":"Bonus de bienvenue Noël","pt.awVotes":"Votes aux World Awards","pt.awards":"Récompense World Awards","x.awBaseline":"On célèbre les fans. On célèbre la communauté.",
   "bdg.blindtest1":"Blind Test — Or",
   "bdg.blindtest2":"Blind Test — Argent",
   "bdg.blindtest3":"Blind Test — Bronze",
@@ -2334,7 +2334,7 @@ es:{
   "bt.seeRank":"Ver la clasificación",
   "bt.saveWarn":"⚠️ Puntuación no guardada (sesión). Inténtalo más tarde.",
   "bt.quitConfirm":"¿Salir del juego? Tu partida no se guardará.",
-  "pt.blindtest":"Bono Blind Test","pt.awVotes":"Votos en los World Awards","pt.awards":"Premio World Awards","x.awBaseline":"Celebramos a los fans. Celebramos la comunidad.",
+  "pt.blindtest":"Bono Blind Test","pt.noel":"Bono de bienvenida de Navidad","pt.awVotes":"Votos en los World Awards","pt.awards":"Premio World Awards","x.awBaseline":"Celebramos a los fans. Celebramos la comunidad.",
   "bdg.blindtest1":"Blind Test — Oro",
   "bdg.blindtest2":"Blind Test — Plata",
   "bdg.blindtest3":"Blind Test — Bronce",
@@ -2726,7 +2726,7 @@ sv:{
   "bt.seeRank":"Se rankingen",
   "bt.saveWarn":"⚠️ Poäng ej sparad (inloggning). Försök igen senare.",
   "bt.quitConfirm":"Lämna spelet? Din omgång sparas inte.",
-  "pt.blindtest":"Blind Test-bonus","pt.awVotes":"Röster i World Awards","pt.awards":"World Awards-pris","x.awBaseline":"Vi firar fansen. Vi firar gemenskapen.",
+  "pt.blindtest":"Blind Test-bonus","pt.noel":"Julvälkomstbonus","pt.awVotes":"Röster i World Awards","pt.awards":"World Awards-pris","x.awBaseline":"Vi firar fansen. Vi firar gemenskapen.",
   "bdg.blindtest1":"Blind Test — Guld",
   "bdg.blindtest2":"Blind Test — Silver",
   "bdg.blindtest3":"Blind Test — Brons",
@@ -3118,7 +3118,7 @@ de:{
   "bt.seeRank":"Rangliste ansehen",
   "bt.saveWarn":"⚠️ Punktzahl nicht gespeichert (Anmeldung). Bitte später erneut versuchen.",
   "bt.quitConfirm":"Spiel verlassen? Deine Runde wird nicht gespeichert.",
-  "pt.blindtest":"Blind-Test-Bonus","pt.awVotes":"Stimmen bei den World Awards","pt.awards":"World-Awards-Preis","x.awBaseline":"Wir feiern die Fans. Wir feiern die Community.",
+  "pt.blindtest":"Blind-Test-Bonus","pt.noel":"Weihnachts-Willkommensbonus","pt.awVotes":"Stimmen bei den World Awards","pt.awards":"World-Awards-Preis","x.awBaseline":"Wir feiern die Fans. Wir feiern die Community.",
   "bdg.blindtest1":"Blind Test — Gold",
   "bdg.blindtest2":"Blind Test — Silber",
   "bdg.blindtest3":"Blind Test — Bronze",
@@ -3510,7 +3510,7 @@ pt:{
   "bt.seeRank":"Ver a classificação",
   "bt.saveWarn":"⚠️ Pontuação não guardada (sessão). Tenta mais tarde.",
   "bt.quitConfirm":"Sair do jogo? A tua partida não será guardada.",
-  "pt.blindtest":"Bônus Blind Test","pt.awVotes":"Votos nos World Awards","pt.awards":"Prémio World Awards","x.awBaseline":"Celebramos os fãs. Celebramos a comunidade.",
+  "pt.blindtest":"Bônus Blind Test","pt.noel":"Bónus de boas-vindas de Natal","pt.awVotes":"Votos nos World Awards","pt.awards":"Prémio World Awards","x.awBaseline":"Celebramos os fãs. Celebramos a comunidade.",
   "bdg.blindtest1":"Blind Test — Ouro",
   "bdg.blindtest2":"Blind Test — Prata",
   "bdg.blindtest3":"Blind Test — Bronze",
@@ -4975,6 +4975,15 @@ function badgesFan(fn){
   return b;
 }
 window.badgesFan=badgesFan;
+/* ─── Opération Noël : +50 points pour toute nouvelle inscription,
+       de l'ouverture jusqu'à la fin du blind test de décembre. ─── */
+const BONUS_NOEL={ du:"2026-12-04", au:"2026-12-13", pts:50 };
+function bonusNoel(fn){
+  if(!fn || !fn.inscritLe) return 0;
+  var j=String(fn.inscritLe).slice(0,10);
+  return (j>=BONUS_NOEL.du && j<=BONUS_NOEL.au) ? BONUS_NOEL.pts : 0;
+}
+window.BONUS_NOEL=BONUS_NOEL; window.bonusNoel=bonusNoel;
 function detailPoints(fn){
   var d=[];
   d.push(["🎫","pt.profil",50]);                                   /* profil créé */
@@ -5018,6 +5027,8 @@ function detailPoints(fn){
   if(_av>0) d.push(["🗳️","pt.awVotes",_av,_av]);
   var _ap=(window.AWARDS_PALMARES&&_uid)?(window.AWARDS_PALMARES[_uid]||0):0;
   if(_ap>0) d.push(["🏆","pt.awards",_ap]);
+  var _noel=bonusNoel(fn);
+  if(_noel>0) d.push(["🎄","pt.noel",_noel]);                      /* bienvenue de Noël */
   var nb=badgesFan(fn).filter(function(_x){return !(_x[2]&&_x[2].noPoints);}).length;
   if(nb>0) d.push(["🏅","pt.badges",nb*10, nb]);                   /* +10 par badge gagné */
   return d;
@@ -5568,7 +5579,7 @@ window.BT_EDITIONS=[
   {id:"2026-09", y:2026, m:9,  d1:18, d2:20},
   {id:"2026-10", y:2026, m:10, d1:16, d2:18},
   {id:"2026-11", y:2026, m:11, d1:13, d2:15, fix:["55","56","57","58"]},
-  {id:"2026-12", y:2026, m:12, d1:18, d2:20}
+  {id:"2026-12", y:2026, m:12, d1:11, d2:13, x2:true}   /* x2 : points du podium doublés */
 ];
 var BT_MOIS={en:["January","February","March","April","May","June","July","August","September","October","November","December"],
   fr:["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],
@@ -5632,8 +5643,9 @@ function btClassement(edId){ return (window.BT_SCORES||[]).filter(function(x){re
   .sort(function(a,b){ return (b.score-a.score)||((a.temps_ms||0)-(b.temps_ms||0)); }); }
 function btCalculBonus(){
   var B={},W={},bonus=[100,50,25];
-  btTerminees().forEach(function(ed){ btClassement(ed.id).slice(0,3).forEach(function(row,i){
-    if(!row.user_id) return; B[row.user_id]=(B[row.user_id]||0)+bonus[i];
+  btTerminees().forEach(function(ed){ var mult = ed.x2 ? 2 : 1;
+    btClassement(ed.id).slice(0,3).forEach(function(row,i){
+    if(!row.user_id) return; B[row.user_id]=(B[row.user_id]||0)+bonus[i]*mult;
     (W[row.user_id]=W[row.user_id]||[]).push({edition:ed.id,rang:i+1}); }); });
   window.BT_BONUS=B; window.BT_WINS=W;
 }
