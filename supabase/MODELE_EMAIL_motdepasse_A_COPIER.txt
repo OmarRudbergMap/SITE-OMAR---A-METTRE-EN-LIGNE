@@ -1,0 +1,68 @@
+<!-- ═══════════════════════════════════════════════════════════════
+     MODÈLE D'E-MAIL SUPABASE · « Reset Password »
+     Site : OMAR RUDBERG WORLD MAP — omarrudbergmap.com
+     Où le coller : supabase.com → projet hdxrajqcawqhpmqypujz →
+       Authentication → Emails → onglet Templates → Reset Password
+       → effacer la case « Message body » → coller ceci → Save.
+     Les deux mots entre accolades sont remplis par Supabase :
+       {{ .ConfirmationURL }} = le lien      {{ .Token }} = le code à 6 chiffres
+     ═══════════════════════════════════════════════════════════════ -->
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#140a12;padding:28px 0;margin:0">
+  <tr>
+    <td align="center">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:520px;background:#1d1019;border-radius:18px;border:1px solid #3a2130">
+        <tr>
+          <td style="padding:26px 30px 6px;text-align:center;font-family:Arial,Helvetica,sans-serif">
+            <div style="font-size:12px;letter-spacing:3px;color:#e6a6b0;font-weight:bold;text-transform:uppercase">Omar Rudberg World Map</div>
+            <div style="font-size:22px;color:#f6efe9;font-weight:bold;margin-top:12px">Nouveau mot de passe</div>
+            <div style="font-size:15px;color:#ac8e8c;margin-top:2px">New password</div>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="padding:16px 30px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#f6efe9">
+            <p style="margin:0 0 6px">Bonjour&nbsp;! Tu as demandé à changer ton mot de passe sur le site.</p>
+            <p style="margin:0;color:#ac8e8c">Hi! You asked to change your password on the site.</p>
+          </td>
+        </tr>
+
+        <!-- ── 1 · LE CODE ───────────────────────────────── -->
+        <tr>
+          <td style="padding:22px 30px 0;font-family:Arial,Helvetica,sans-serif">
+            <div style="background:#140a12;border:2px solid #f0cd76;border-radius:14px;padding:18px;text-align:center">
+              <div style="font-size:11px;letter-spacing:2px;color:#e6a6b0;font-weight:bold;text-transform:uppercase">Ton code &middot; your code</div>
+              <div style="font-size:34px;letter-spacing:10px;color:#f0cd76;font-weight:bold;margin:10px 0 4px">{{ .Token }}</div>
+              <div style="font-size:12px;color:#ac8e8c;line-height:1.5">
+                Recopie ce code sur le site, sous «&nbsp;Mot de passe oublié&nbsp;?&nbsp;»<br>
+                Type this code on the site, under &ldquo;Forgot password?&rdquo;
+              </div>
+            </div>
+          </td>
+        </tr>
+
+        <!-- ── 2 · LE LIEN ───────────────────────────────── -->
+        <tr>
+          <td style="padding:20px 30px 0;text-align:center;font-family:Arial,Helvetica,sans-serif">
+            <div style="font-size:12px;color:#ac8e8c;margin-bottom:10px">Ou clique simplement ici &middot; Or just click here</div>
+            <a href="{{ .ConfirmationURL }}" style="display:inline-block;background:#b33533;color:#ffffff;text-decoration:none;font-weight:bold;font-size:15px;padding:13px 26px;border-radius:40px">Choisir mon mot de passe</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="padding:20px 30px 26px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#ac8e8c">
+            <p style="margin:0 0 8px">Si le lien affiche «&nbsp;lien expiré&nbsp;», pas de panique&nbsp;: utilise le code à 6&nbsp;chiffres ci-dessus, il marche toujours.</p>
+            <p style="margin:0 0 14px">If the link says &ldquo;link expired&rdquo;, don&rsquo;t worry: use the 6-digit code above, it always works.</p>
+            <p style="margin:0;border-top:1px solid #3a2130;padding-top:14px">Tu n&rsquo;as rien demandé&nbsp;? Ignore ce message, ton mot de passe ne change pas.<br>
+            Didn&rsquo;t ask for this? Just ignore this email, nothing changes.</p>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="padding:0 30px 24px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#6d5560">
+            omarrudbergmap.com
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
