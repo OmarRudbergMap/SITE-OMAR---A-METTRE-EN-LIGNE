@@ -570,7 +570,7 @@ footer .marque{font-family:'Bebas Neue';font-size:1.1rem;letter-spacing:.15em;co
         <p style="margin:4px 0"><span data-i18n="acc.connected">Connected:</span> <b id="auth-qui"></b></p>
         <button type="button" class="btn fantome" onclick="seDeconnecter()" data-i18n="acc.logout">Log out</button>
       </div>
-      <div style="font-size:.66rem;opacity:.5;margin-top:8px">version : COMPTES-171</div>
+      <div style="font-size:.66rem;opacity:.5;margin-top:8px">version : COMPTES-173</div>
     </div>
     <div class="verre" id="dejaFiche" style="display:none;margin-bottom:16px">
       <h3 class="accent" data-i18n="acc.haveCard">Your card is created ✓</h3>
@@ -613,6 +613,10 @@ footer .marque{font-family:'Bebas Neue';font-size:1.1rem;letter-spacing:.15em;co
         <label for="f-chanson" data-i18n="form.favSong">Favourite song *</label>
         <input type="text" id="f-chanson" list="chansons" required data-i18n-ph="form.favSongPh" placeholder="Pick one or type">
         <datalist id="chansons">
+          <option>Tu Novio</option>
+          <option>Clubbin</option>
+          <option>Cuidado Con Mi Corazón</option>
+          <option>Caution</option>
           <option>Careless</option>
           <option>It Takes a Fool to Remain Sane</option>
           <option>Mi Casa Su Casa</option>
@@ -1377,7 +1381,13 @@ const PH_LUZROJA="photos/PH_LUZROJA.webp"
 const PH_BENJAMINS="photos/PH_BENJAMINS.webp"
 /* EP MIRAGE (06/11/2026) — pochette fournie par la modératrice le 06/11. */
 const PH_MIRAGE="photos/PH_MIRAGE.webp"
+/* EP TU NOVIO (11/12/2026) — pochette fournie par la modératrice le 11/12. */
+const PH_TUNOVIO="photos/PH_TUNOVIO.webp"
 const PHOTOS_CHANSONS={
+  "Tu Novio":PH_TUNOVIO,
+  "Clubbin":PH_TUNOVIO,
+  "Cuidado Con Mi Corazón":PH_TUNOVIO,
+  "Caution":PH_TUNOVIO,
   "Mirage":PH_MIRAGE,
   "Slow Dancer":PH_MIRAGE,
   "Could've Been Love":PH_MIRAGE,
@@ -5616,7 +5626,7 @@ window.BT_SONGS=[
 {n:"53",t:"Coast Side",a:["coast side"]},
 {n:"54",t:"Om om och om igen",a:["om om och om igen"]}
 ];/* ==================== BLIND TEST OMAR ==================== */
-window.BT_POCHETTES = window.BT_POCHETTES || ["PH_MALANDRO","PH_SIREN","PH_WORLD","PH_GABRIELA","PH_BEBEZINHO","PH_DYING","PH_NOTABOY","PH_GIRLFRIEND","PH_LOSEME","PH_WRONG","PH_SABOTAGE","PH_TALK","PH_BYEBYE","PH_REDLIGHT","PH_HAPPIER","PH_SHEFELL","PH_CMBYN","PH_SIMONSSONG","PH_TODODETI","PH_DUM","PH_ALLHEAD","PH_BREATHE","PH_DALEBYE","PH_EXCITED","PH_FOOL","PH_JAGE","PH_LAMESA","PH_LAPPAR","PH_LUZROJA","PH_MICASA","PH_MINFORSTA","PH_MOVING","PH_NAKNA","PH_OFFMYMIND","PH_OMOM","PH_OUFF","PH_PULLUP","PH_QUEPASA","PH_QUEPUEDO","PH_REMEMBER","PH_SORRY","PH_SUNRISE","PH_TELEPHONE"].map(function(n){return "photos/"+n+".webp";});
+window.BT_POCHETTES = window.BT_POCHETTES || ["PH_TUNOVIO","PH_MIRAGE","PH_MALANDRO","PH_SIREN","PH_WORLD","PH_GABRIELA","PH_BEBEZINHO","PH_DYING","PH_NOTABOY","PH_GIRLFRIEND","PH_LOSEME","PH_WRONG","PH_SABOTAGE","PH_TALK","PH_BYEBYE","PH_REDLIGHT","PH_HAPPIER","PH_SHEFELL","PH_CMBYN","PH_SIMONSSONG","PH_TODODETI","PH_DUM","PH_ALLHEAD","PH_BREATHE","PH_DALEBYE","PH_EXCITED","PH_FOOL","PH_JAGE","PH_LAMESA","PH_LAPPAR","PH_LUZROJA","PH_MICASA","PH_MINFORSTA","PH_MOVING","PH_NAKNA","PH_OFFMYMIND","PH_OMOM","PH_OUFF","PH_PULLUP","PH_QUEPASA","PH_QUEPUEDO","PH_REMEMBER","PH_SORRY","PH_SUNRISE","PH_TELEPHONE"].map(function(n){return "photos/"+n+".webp";});
 window.BT_SCORES=[];
 window.BT_BONUS={};
 window.BT_WINS={};
@@ -6547,6 +6557,11 @@ const T0_STREAMS = new Date("2026-05-25T00:00:00Z").getTime();   /* dossier de p
 const T0_KWORB = new Date("2026-12-05T00:00:00Z").getTime();   /* recalé sur la somme réelle de la liste au 05.12.2026 */
 const TOTAL_STREAMS = { s:257203962, r:1.02 };  /* = somme exacte de toutes les chansons de la liste au 05.12.2026 */
 const DISCO=[
+ /* EP TU NOVIO — sorti le 11/12/2026. Streams à 0 en attendant le premier relevé. */
+ {n:"Tu Novio", d:"2026-12-11", s:0, r:0, t0:"2026-12-11"},
+ {n:"Clubbin", d:"2026-12-11", s:0, r:0, t0:"2026-12-11"},
+ {n:"Cuidado Con Mi Corazón", d:"2026-12-11", s:0, r:0, t0:"2026-12-11"},
+ {n:"Caution", d:"2026-12-11", s:0, r:0, t0:"2026-12-11"},
  /* EP MIRAGE — sorti le 06/11/2026. Streams à 0 en attendant le premier relevé. */
  {n:"Mirage", d:"2026-11-06", s:521085, r:0.11673, t0:"2026-12-05"},
  {n:"Slow Dancer", d:"2026-11-06", s:340442, r:0.07726, t0:"2026-12-05"},
@@ -11584,6 +11599,12 @@ function rendreExtension(){
 const URL_CARELESS="https://open.spotify.com/track/4JP5g7hhIZjvquzHfa3Ebz";
 /* identifiants Spotify vérifiés du catalogue d'Omar Rudberg */
 const CHANSONS_ID={
+  /* EP TU NOVIO — 11/12/2026 */
+  "tu novio":"0w60M96J9QysvLzyldLirB",
+  "clubbin":"251qusEKyYHCTp4kXICw8x",
+  "cuidado con mi corazón":"5sSaBalnQr9zHbDWBjmEB6",
+  "cuidado con mi corazon":"5sSaBalnQr9zHbDWBjmEB6",
+  "caution":"50nifpuViRlxDvOjRiGSoB",
   /* EP MIRAGE — 06/11/2026 */
   "mirage":"5MA0AMoM38Nx7tNZFdUYUA",
   "slow dancer":"5XCiMwWgX1VgoHKW4RfUev",
